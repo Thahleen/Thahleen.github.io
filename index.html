@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thahleen Banu M | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8f9; --surface:#ffffff; --ink:#14212b; --muted:#56656f; --line:#d9e1e5; --accent:#0b7a75; --accent-ink:#ffffff; --tint:#e3f1f0;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Manrope",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{--bg:#0e171d; --surface:#15222b; --ink:#e6eef2; --muted:#93a4ae; --line:#26353f; --accent:#4fd1c5; --accent-ink:#06211f; --tint:#12302f; color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 40px;border-bottom:1px solid var(--line)}
+.role{display:inline-block;background:var(--tint);color:var(--accent);font-weight:600;font-size:14px;padding:4px 12px;border-radius:99px}
+header h1{font-size:clamp(36px,7vw,56px);margin:16px 0 12px}
+header p{max-width:60ch;color:var(--muted);font-size:18px;margin:0 0 24px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:28px;margin-bottom:20px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.skill h3{font-size:17px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{background:var(--tint);color:var(--ink);font-size:14px;padding:3px 10px;border-radius:6px}
+.proj{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:24px;margin-bottom:20px}
+.proj h3{font-size:22px;margin-bottom:4px}
+.proj .tag{color:var(--muted);font-size:14px;margin:0 0 12px}
+.proj ul{margin:12px 0 16px;padding-left:20px}
+.proj ul.chips{padding-left:0}
+.proj li{margin-bottom:6px}
+.proj p{margin:0;max-width:65ch}
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.edu strong{font-family:var(--display);font-size:18px}
+.edu span{color:var(--muted)}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.item strong{font-family:var(--display);font-size:18px}
+.item p{margin:6px 0 0;color:var(--muted)}
+#contact{border-bottom:0}
+.contact{display:grid;gap:8px;max-width:420px}
+.contact div{display:flex;flex-wrap:wrap;gap:4px 12px}
+.contact span,.contact a{overflow-wrap:anywhere}
+.contact b{min-width:80px;color:var(--muted);font-weight:600}
+footer{padding:24px 0 48px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="role">B.Sc. Data Analytics</span>
+    <h1>Thahleen Banu M</h1>
+    <p>I build practical data and web projects, from tracking systems to dashboards, using SQL, Power BI and HTML.</p>
+    <div class="links">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="#contact">Contact me</a>
+      <a class="btn ghost" href="https://github.com/Thahleen">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/thahleen-banu-901335342">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p style="max-width:65ch;margin:0">I am a B.Sc. Data Analytics student at B.S. Abdur Rahman Crescent Institute of Science and Technology. I like building tools that solve everyday tracking problems, such as managing blood donors and student attendance. I also completed a front-end development internship. I am looking for an entry-level role where I can keep learning and build real data products.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"><h3>Data analysis</h3><ul class="chips"><li>SQL</li><li>Power BI</li><li>Google Colab</li><li>Data visualization</li></ul></div>
+      <div class="skill"><h3>Web</h3><ul class="chips"><li>HTML</li><li>Front-end development</li></ul></div>
+      <div class="skill"><h3>Tools</h3><ul class="chips"><li>VS Code</li><li>GitHub</li><li>Google Colab</li><li>Power BI</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+
+    <article class="proj">
+      <h3>Blood Donor Tracker</h3>
+      <p class="tag">Donor record system</p>
+      <p>A system that keeps blood donor records in one place so donors can be found and tracked easily.</p>
+      <ul class="chips" style="margin-top:12px"><li>HTML</li><li>SQL database</li><li>VS Code</li><li>GitHub</li></ul>
+      <p style="margin-top:12px"><a href="https://github.com/Thahleen/Blood-Donor-Tracker">View the project on GitHub</a></p>
+    </article>
+
+    <article class="proj">
+      <h3>Attendance Tracker</h3>
+      <p class="tag">Course-wise attendance system</p>
+      <p>A tracker that calculates attendance percentage for every course, hour by hour.</p>
+      <ul>
+        <li>Timetable can be changed week by week.</li>
+        <li>Saturday class order can be set to the student's preference.</li>
+      </ul>
+      <ul class="chips"><li>HTML</li><li>VS Code</li><li>GitHub</li></ul>
+    </article>
+
+    <article class="proj">
+      <h3>More projects</h3>
+      <p>I have built more projects with VS Code, HTML, GitHub and Google Colab.</p>
+      <p style="margin-top:12px"><a href="https://github.com/Thahleen">See all my work on GitHub</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><strong>B.Sc. Data Analytics</strong><br><span>B.S. Abdur Rahman Crescent Institute of Science and Technology</span></div>
+      <span>CGPA 8.2 · Expected 2028</span>
+    </div>
+  </div>
+</section>
+
+<section id="internship">
+  <div class="wrap">
+    <h2>Internship</h2>
+    <div class="item"><strong>Front-end Development Intern</strong><p>Saiket Systems · 1 month (24 May 2026 to 24 Jun 2026)</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <div><b>Email</b><a href="mailto:thahleenbanu@gmail.com">thahleenbanu@gmail.com</a></div>
+      <div><b>Phone</b><span>7845036843</span></div>
+      <div><b>LinkedIn</b><a href="https://www.linkedin.com/in/thahleen-banu-901335342">linkedin.com/in/thahleen-banu-901335342</a></div>
+      <div><b>GitHub</b><a href="https://github.com/Thahleen">github.com/Thahleen</a></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">Portfolio of Thahleen Banu M</div></footer>
+
+</body>
+</html>
